@@ -21,688 +21,676 @@
           "Dapper.SqlBuilder": "2.1.66",
           "DialogHost.Avalonia": "0.9.3",
           "MessageBox.Avalonia": "3.1.5",
-          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "System.Reactive": "6.0.1",
-          "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64": "8.0.31",
-          "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64": "8.0.31"
+          "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64": "8.0.34",
+          "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64": "8.0.34"
         },
         "runtime": {
           "CapacitorScanner.dll": {}
         }
       },
-      "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64/8.0.31": {
+      "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64/8.0.34": {
         "runtime": {
           "Microsoft.CSharp.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "Microsoft.VisualBasic.Core.dll": {
             "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.3126.42015"
+            "fileVersion": "13.0.3426.52217"
           },
           "Microsoft.VisualBasic.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "Microsoft.Win32.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "Microsoft.Win32.Registry.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.AppContext.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Buffers.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Collections.Concurrent.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Collections.Immutable.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Collections.NonGeneric.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Collections.Specialized.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Collections.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.Annotations.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.DataAnnotations.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.EventBasedAsync.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.TypeConverter.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ComponentModel.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Configuration.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Console.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Core.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Data.Common.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Data.DataSetExtensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Data.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.Contracts.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.Debug.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
-          },
-          "System.Diagnostics.DiagnosticSource.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.FileVersionInfo.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.Process.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.StackTrace.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.TextWriterTraceListener.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.Tools.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.TraceSource.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Diagnostics.Tracing.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Drawing.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Drawing.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Dynamic.Runtime.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Formats.Asn1.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Formats.Tar.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Globalization.Calendars.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Globalization.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Globalization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Compression.Brotli.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Compression.FileSystem.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Compression.ZipFile.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Compression.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.FileSystem.AccessControl.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.FileSystem.DriveInfo.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.FileSystem.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.FileSystem.Watcher.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.FileSystem.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.IsolatedStorage.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.MemoryMappedFiles.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Pipes.AccessControl.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.Pipes.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.UnmanagedMemoryStream.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.IO.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Linq.Expressions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Linq.Parallel.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Linq.Queryable.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Linq.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Memory.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Http.Json.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Http.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.HttpListener.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Mail.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.NameResolution.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.NetworkInformation.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Ping.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Quic.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Requests.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Security.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.ServicePoint.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.Sockets.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.WebClient.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.WebHeaderCollection.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.WebProxy.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.WebSockets.Client.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.WebSockets.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Net.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Numerics.Vectors.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Numerics.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ObjectModel.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Private.CoreLib.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Private.DataContractSerialization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Private.Uri.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Private.Xml.Linq.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Private.Xml.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.DispatchProxy.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Emit.ILGeneration.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Emit.Lightweight.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Emit.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Metadata.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.TypeExtensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Reflection.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Resources.Reader.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Resources.ResourceManager.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Resources.Writer.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.CompilerServices.Unsafe.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.CompilerServices.VisualC.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Handles.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.InteropServices.JavaScript.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.InteropServices.RuntimeInformation.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.InteropServices.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Intrinsics.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Loader.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Numerics.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Serialization.Formatters.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Serialization.Json.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Serialization.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Serialization.Xml.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.Serialization.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Runtime.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.AccessControl.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Claims.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.Algorithms.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.Cng.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.Csp.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.Encoding.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.OpenSsl.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.Primitives.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.X509Certificates.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Cryptography.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Principal.Windows.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.Principal.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.SecureString.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Security.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ServiceModel.Web.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ServiceProcess.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Text.Encoding.CodePages.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Text.Encoding.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Text.Encoding.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
-          },
-          "System.Text.Encodings.Web.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
-          },
-          "System.Text.Json.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Text.RegularExpressions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Channels.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Overlapped.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Tasks.Dataflow.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Tasks.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Tasks.Parallel.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Tasks.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Thread.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.ThreadPool.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.Timer.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Threading.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Transactions.Local.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Transactions.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.ValueTuple.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Web.HttpUtility.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Web.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Windows.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.Linq.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.ReaderWriter.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.Serialization.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.XDocument.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.XPath.XDocument.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.XPath.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.XmlDocument.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.XmlSerializer.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.Xml.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "System.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "WindowsBase.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "mscorlib.dll": {
             "assemblyVersion": "4.0.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           },
           "netstandard.dll": {
             "assemblyVersion": "2.1.0.0",
-            "fileVersion": "8.0.3126.42015"
+            "fileVersion": "8.0.3426.52217"
           }
         },
         "native": {
@@ -750,351 +738,351 @@
           }
         }
       },
-      "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64/8.0.31": {
+      "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64/8.0.34": {
         "runtime": {
           "Microsoft.AspNetCore.Antiforgery.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.BearerToken.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.Cookies.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.OAuth.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authentication.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authorization.Policy.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Authorization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.Authorization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.Endpoints.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.Forms.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.Server.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.Web.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Components.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Connections.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.CookiePolicy.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Cors.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Cryptography.Internal.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.DataProtection.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.DataProtection.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.DataProtection.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Diagnostics.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Diagnostics.HealthChecks.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Diagnostics.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.HostFiltering.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Hosting.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Hosting.Server.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Hosting.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Html.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Connections.Common.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Connections.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Features.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.Results.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Http.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.HttpLogging.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.HttpOverrides.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.HttpsPolicy.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Identity.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Localization.Routing.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Localization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Metadata.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.ApiExplorer.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Cors.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.DataAnnotations.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Formatters.Json.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Formatters.Xml.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Localization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.Razor.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.RazorPages.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.TagHelpers.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.ViewFeatures.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Mvc.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.OutputCaching.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.RateLimiting.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Razor.Runtime.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Razor.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.RequestDecompression.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.ResponseCaching.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.ResponseCaching.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.ResponseCompression.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Rewrite.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Routing.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Routing.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.HttpSys.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.IIS.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.IISIntegration.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.Kestrel.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Server.Kestrel.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.Session.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.SignalR.Common.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.SignalR.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.SignalR.Protocols.Json.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.SignalR.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.StaticFiles.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.WebSockets.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.WebUtilities.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.AspNetCore.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Caching.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1103,14 +1091,6 @@
           "Microsoft.Extensions.Caching.Memory.dll": {
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.1024.46610"
-          },
-          "Microsoft.Extensions.Configuration.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
-          },
-          "Microsoft.Extensions.Configuration.Binder.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.724.31311"
           },
           "Microsoft.Extensions.Configuration.CommandLine.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1134,7 +1114,7 @@
           },
           "Microsoft.Extensions.Configuration.KeyPerFile.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Configuration.UserSecrets.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1144,21 +1124,13 @@
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.1024.46610"
           },
-          "Microsoft.Extensions.Configuration.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
-          },
-          "Microsoft.Extensions.Diagnostics.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
-          },
           "Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Diagnostics.HealthChecks.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Diagnostics.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1166,11 +1138,7 @@
           },
           "Microsoft.Extensions.Features.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
-          },
-          "Microsoft.Extensions.FileProviders.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.FileProviders.Composite.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1178,7 +1146,7 @@
           },
           "Microsoft.Extensions.FileProviders.Embedded.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.FileProviders.Physical.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1187,10 +1155,6 @@
           "Microsoft.Extensions.FileSystemGlobbing.dll": {
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.23.53103"
-          },
-          "Microsoft.Extensions.Hosting.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
           },
           "Microsoft.Extensions.Hosting.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1202,23 +1166,19 @@
           },
           "Microsoft.Extensions.Identity.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Identity.Stores.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Localization.Abstractions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Localization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
-          },
-          "Microsoft.Extensions.Logging.Abstractions.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1325.6609"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Logging.Configuration.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1244,13 +1204,9 @@
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.1024.46610"
           },
-          "Microsoft.Extensions.Logging.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
-          },
           "Microsoft.Extensions.ObjectPool.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1260,41 +1216,29 @@
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.23.53103"
           },
-          "Microsoft.Extensions.Options.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.224.6711"
-          },
-          "Microsoft.Extensions.Primitives.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
-          },
           "Microsoft.Extensions.WebEncoders.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.JSInterop.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "Microsoft.Net.Http.Headers.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3126.42125"
+            "fileVersion": "8.0.3426.52311"
           },
           "System.Diagnostics.EventLog.dll": {
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.1525.16413"
           },
-          "System.IO.Pipelines.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
-          },
           "System.Security.Cryptography.Pkcs.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.1024.46610"
+            "fileVersion": "8.0.3226.50405"
           },
           "System.Security.Cryptography.Xml.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.2926.32403"
+            "fileVersion": "8.0.3226.50405"
           },
           "System.Threading.RateLimiting.dll": {
             "assemblyVersion": "8.0.0.0",
@@ -1310,47 +1254,58 @@
         "runtime": {
           "lib/net8.0/Avalonia.Base.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Base.dll"
           },
           "lib/net8.0/Avalonia.Controls.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Controls.dll"
           },
           "lib/net8.0/Avalonia.DesignerSupport.dll": {
             "assemblyVersion": "0.7.0.0",
-            "fileVersion": "0.7.0.0"
+            "fileVersion": "0.7.0.0",
+            "localPath": "Avalonia.DesignerSupport.dll"
           },
           "lib/net8.0/Avalonia.Dialogs.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Dialogs.dll"
           },
           "lib/net8.0/Avalonia.Markup.Xaml.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Markup.Xaml.dll"
           },
           "lib/net8.0/Avalonia.Markup.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Markup.dll"
           },
           "lib/net8.0/Avalonia.Metal.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Metal.dll"
           },
           "lib/net8.0/Avalonia.MicroCom.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.MicroCom.dll"
           },
           "lib/net8.0/Avalonia.OpenGL.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.OpenGL.dll"
           },
           "lib/net8.0/Avalonia.Vulkan.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Vulkan.dll"
           },
           "lib/net8.0/Avalonia.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.dll"
           }
         }
       },
@@ -1361,7 +1316,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Controls.ItemsRepeater.dll": {
             "assemblyVersion": "11.1.5.0",
-            "fileVersion": "11.1.5.0"
+            "fileVersion": "11.1.5.0",
+            "localPath": "Avalonia.Controls.ItemsRepeater.dll"
           }
         }
       },
@@ -1376,7 +1332,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Desktop.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Desktop.dll"
           }
         }
       },
@@ -1387,7 +1344,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Fonts.Inter.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Fonts.Inter.dll"
           }
         }
       },
@@ -1399,7 +1357,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.FreeDesktop.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.FreeDesktop.dll"
           }
         }
       },
@@ -1411,7 +1370,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.LinuxFramebuffer.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.LinuxFramebuffer.dll"
           }
         }
       },
@@ -1422,7 +1382,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Native.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Native.dll"
           }
         }
       },
@@ -1430,7 +1391,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Remote.Protocol.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Remote.Protocol.dll"
           }
         }
       },
@@ -1445,7 +1407,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Skia.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Skia.dll"
           }
         }
       },
@@ -1456,7 +1419,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.Themes.Fluent.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Themes.Fluent.dll"
           }
         }
       },
@@ -1467,11 +1431,13 @@
         "runtime": {
           "lib/net8.0/Avalonia.Win32.Automation.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Win32.Automation.dll"
           },
           "lib/net8.0/Avalonia.Win32.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.Win32.dll"
           }
         }
       },
@@ -1484,7 +1450,8 @@
         "runtime": {
           "lib/net8.0/Avalonia.X11.dll": {
             "assemblyVersion": "11.3.12.0",
-            "fileVersion": "11.3.12.0"
+            "fileVersion": "11.3.12.0",
+            "localPath": "Avalonia.X11.dll"
           }
         }
       },
@@ -1495,7 +1462,8 @@
         "runtime": {
           "lib/net6.0/ColorTextBlock.Avalonia.dll": {
             "assemblyVersion": "11.0.2.0",
-            "fileVersion": "11.0.2.0"
+            "fileVersion": "11.0.2.0",
+            "localPath": "ColorTextBlock.Avalonia.dll"
           }
         }
       },
@@ -1503,7 +1471,8 @@
         "runtime": {
           "lib/net6.0/CommunityToolkit.Mvvm.dll": {
             "assemblyVersion": "8.2.0.0",
-            "fileVersion": "8.2.1.1"
+            "fileVersion": "8.2.1.1",
+            "localPath": "CommunityToolkit.Mvvm.dll"
           }
         }
       },
@@ -1511,7 +1480,8 @@
         "runtime": {
           "lib/net8.0/Dapper.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.1.66.48463"
+            "fileVersion": "2.1.66.48463",
+            "localPath": "Dapper.dll"
           }
         }
       },
@@ -1522,7 +1492,8 @@
         "runtime": {
           "lib/net8.0/Dapper.SqlBuilder.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.1.66.48463"
+            "fileVersion": "2.1.66.48463",
+            "localPath": "Dapper.SqlBuilder.dll"
           }
         }
       },
@@ -1533,7 +1504,8 @@
         "runtime": {
           "lib/netstandard2.0/DialogHost.Avalonia.dll": {
             "assemblyVersion": "0.9.3.0",
-            "fileVersion": "0.9.3.0"
+            "fileVersion": "0.9.3.0",
+            "localPath": "DialogHost.Avalonia.dll"
           }
         }
       },
@@ -1541,14 +1513,16 @@
         "runtime": {
           "lib/net8.0/HarfBuzzSharp.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "8.3.1.1"
+            "fileVersion": "8.3.1.1",
+            "localPath": "HarfBuzzSharp.dll"
           }
         }
       },
       "HarfBuzzSharp.NativeAssets.Linux/8.3.1.1": {
         "native": {
           "runtimes/linux-x64/native/libHarfBuzzSharp.so": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "libHarfBuzzSharp.so"
           }
         }
       },
@@ -1560,7 +1534,8 @@
         "runtime": {
           "lib/net6.0/Markdown.Avalonia.dll": {
             "assemblyVersion": "11.0.2.0",
-            "fileVersion": "11.0.2.0"
+            "fileVersion": "11.0.2.0",
+            "localPath": "Markdown.Avalonia.dll"
           }
         }
       },
@@ -1573,7 +1548,8 @@
         "runtime": {
           "lib/netstandard2.0/MsBox.Avalonia.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+            "fileVersion": "1.0.0.0",
+            "localPath": "MsBox.Avalonia.dll"
           }
         }
       },
@@ -1581,7 +1557,17 @@
         "runtime": {
           "lib/net5.0/MicroCom.Runtime.dll": {
             "assemblyVersion": "0.11.0.0",
-            "fileVersion": "0.11.0.0"
+            "fileVersion": "0.11.0.0",
+            "localPath": "MicroCom.Runtime.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
           }
         }
       },
@@ -1598,26 +1584,172 @@
         "runtime": {
           "lib/net8.0/Microsoft.Data.Sqlite.dll": {
             "assemblyVersion": "8.0.7.0",
-            "fileVersion": "8.0.724.31404"
+            "fileVersion": "8.0.724.31404",
+            "localPath": "Microsoft.Data.Sqlite.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection/9.0.7": {
+      "Microsoft.Extensions.Configuration/11.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.7"
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
         },
         "runtime": {
-          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.725.31616"
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.7": {
+      "Microsoft.Extensions.Configuration.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
         "runtime": {
-          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.725.31616"
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/11.0.0": {
+        "dependencies": {
+          "System.Text.Encodings.Web": "11.0.0",
+          "System.Text.Json": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyModel.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.Hosting.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Options.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
@@ -1625,7 +1757,126 @@
         "runtime": {
           "lib/netstandard2.0/Microsoft.OpenApi.dll": {
             "assemblyVersion": "1.6.14.0",
-            "fileVersion": "1.6.14.0"
+            "fileVersion": "1.6.14.0",
+            "localPath": "Microsoft.OpenApi.dll"
+          }
+        }
+      },
+      "Serilog/4.4.0": {
+        "runtime": {
+          "lib/net8.0/Serilog.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0",
+            "localPath": "Serilog.dll"
+          }
+        }
+      },
+      "Serilog.AspNetCore/11.0.0": {
+        "dependencies": {
+          "Serilog": "4.4.0",
+          "Serilog.Extensions.Hosting": "11.0.0",
+          "Serilog.Formatting.Compact": "3.0.0",
+          "Serilog.Settings.Configuration": "11.0.0",
+          "Serilog.Sinks.Console": "6.1.1",
+          "Serilog.Sinks.Debug": "3.0.0",
+          "Serilog.Sinks.File": "7.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Serilog.AspNetCore.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Serilog.AspNetCore.dll"
+          }
+        }
+      },
+      "Serilog.Extensions.Hosting/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Hosting.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Serilog": "4.4.0",
+          "Serilog.Extensions.Logging": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Serilog.Extensions.Hosting.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Serilog.Extensions.Hosting.dll"
+          }
+        }
+      },
+      "Serilog.Extensions.Logging/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Serilog.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Serilog.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Serilog.Formatting.Compact/3.0.0": {
+        "dependencies": {
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Formatting.Compact.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0",
+            "localPath": "Serilog.Formatting.Compact.dll"
+          }
+        }
+      },
+      "Serilog.Settings.Configuration/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.DependencyModel": "11.0.0",
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Serilog.Settings.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Serilog.Settings.Configuration.dll"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.1.1": {
+        "dependencies": {
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Console.dll": {
+            "assemblyVersion": "6.1.1.0",
+            "fileVersion": "6.1.1.0",
+            "localPath": "Serilog.Sinks.Console.dll"
+          }
+        }
+      },
+      "Serilog.Sinks.Debug/3.0.0": {
+        "dependencies": {
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Debug.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0",
+            "localPath": "Serilog.Sinks.Debug.dll"
+          }
+        }
+      },
+      "Serilog.Sinks.File/7.0.0": {
+        "dependencies": {
+          "Serilog": "4.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.File.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0",
+            "localPath": "Serilog.Sinks.File.dll"
           }
         }
       },
@@ -1633,7 +1884,8 @@
         "runtime": {
           "lib/net6.0/SkiaSharp.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.9.0"
+            "fileVersion": "2.88.9.0",
+            "localPath": "SkiaSharp.dll"
           }
         }
       },
@@ -1643,19 +1895,21 @@
         },
         "native": {
           "runtimes/linux-x64/native/libSkiaSharp.so": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.so"
           }
         }
       },
       "SQLitePCLRaw.bundle_e_sqlite3/2.1.6": {
         "dependencies": {
-          "SQLitePCLRaw.lib.e_sqlite3": "2.1.6",
+          "SQLitePCLRaw.lib.e_sqlite3": "3.53.3",
           "SQLitePCLRaw.provider.e_sqlite3": "2.1.6"
         },
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
             "assemblyVersion": "2.1.6.2060",
-            "fileVersion": "2.1.6.2060"
+            "fileVersion": "2.1.6.2060",
+            "localPath": "SQLitePCLRaw.batteries_v2.dll"
           }
         }
       },
@@ -1663,14 +1917,20 @@
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
             "assemblyVersion": "2.1.6.2060",
-            "fileVersion": "2.1.6.2060"
+            "fileVersion": "2.1.6.2060",
+            "localPath": "SQLitePCLRaw.core.dll"
           }
         }
       },
-      "SQLitePCLRaw.lib.e_sqlite3/2.1.6": {
+      "SQLitePCLRaw.lib.e_sqlite3/3.53.3": {
         "native": {
+          "runtimes/linux-x64/native/libe_sqlite3.a": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libe_sqlite3.a"
+          },
           "runtimes/linux-x64/native/libe_sqlite3.so": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "libe_sqlite3.so"
           }
         }
       },
@@ -1681,7 +1941,8 @@
         "runtime": {
           "lib/net6.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
             "assemblyVersion": "2.1.6.2060",
-            "fileVersion": "2.1.6.2060"
+            "fileVersion": "2.1.6.2060",
+            "localPath": "SQLitePCLRaw.provider.e_sqlite3.dll"
           }
         }
       },
@@ -1699,7 +1960,8 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.Swagger.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401"
+            "fileVersion": "6.6.2.401",
+            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
           }
         }
       },
@@ -1710,7 +1972,8 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401"
+            "fileVersion": "6.6.2.401",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
           }
         }
       },
@@ -1718,7 +1981,26 @@
         "runtime": {
           "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
             "assemblyVersion": "6.6.2.0",
-            "fileVersion": "6.6.2.401"
+            "fileVersion": "6.6.2.401",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
+          }
+        }
+      },
+      "System.Diagnostics.DiagnosticSource/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/System.Diagnostics.DiagnosticSource.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Diagnostics.DiagnosticSource.dll"
+          }
+        }
+      },
+      "System.IO.Pipelines/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.IO.Pipelines.dll"
           }
         }
       },
@@ -1726,21 +2008,52 @@
         "runtime": {
           "lib/net6.0/System.Reactive.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.1.7420"
+            "fileVersion": "6.0.1.7420",
+            "localPath": "System.Reactive.dll"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Encodings.Web.dll"
+          }
+        }
+      },
+      "System.Text.Json/11.0.0": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0",
+          "System.IO.Pipelines": "11.0.0",
+          "System.Text.Encodings.Web": "11.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/System.Text.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Json.dll"
           }
         }
       },
       "Tmds.DBus.Protocol/0.21.2": {
+        "dependencies": {
+          "System.IO.Pipelines": "11.0.0"
+        },
         "runtime": {
           "lib/net8.0/Tmds.DBus.Protocol.dll": {
             "assemblyVersion": "0.21.2.0",
-            "fileVersion": "0.21.2.0"
+            "fileVersion": "0.21.2.0",
+            "localPath": "Tmds.DBus.Protocol.dll"
           }
         }
       },
       "CapacitorScanner.Api/1.0.0": {
         "dependencies": {
           "CapacitorScanner.Core": "1.0.0",
+          "SQLitePCLRaw.lib.e_sqlite3": "3.53.3",
+          "Serilog.AspNetCore": "11.0.0",
+          "Serilog.Sinks.File": "7.0.0",
           "Swashbuckle.AspNetCore": "6.6.2"
         },
         "runtime": {
@@ -1770,12 +2083,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64/8.0.31": {
+    "runtimepack.Microsoft.NETCore.App.Runtime.linux-x64/8.0.34": {
       "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
     },
-    "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64/8.0.31": {
+    "runtimepack.Microsoft.AspNetCore.App.Runtime.linux-x64/8.0.34": {
       "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
@@ -1934,6 +2247,13 @@
       "path": "microcom.runtime/0.11.0",
       "hashPath": "microcom.runtime.0.11.0.nupkg.sha512"
     },
+    "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Uw3pD0oeX6kNS+pa8U9VaqUh3tcdQeY/cUILF89zDLeYgvfat0pzIi9kjK1nkA9u+3R7ZtAY9GsU1cgqVS+u4A==",
+      "path": "microsoft.bcl.asyncinterfaces/11.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.11.0.0.nupkg.sha512"
+    },
     "Microsoft.Data.Sqlite/8.0.7": {
       "type": "package",
       "serviceable": true,
@@ -1948,19 +2268,96 @@
       "path": "microsoft.data.sqlite.core/8.0.7",
       "hashPath": "microsoft.data.sqlite.core.8.0.7.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection/9.0.7": {
+    "Microsoft.Extensions.Configuration/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-i05AYA91vgq0as84ROVCyltD2gnxaba/f1Qw2rG7mUsS0gv8cPTr1Gm7jPQHq7JTr4MJoQUcanLVs16tIOUJaQ==",
-      "path": "microsoft.extensions.dependencyinjection/9.0.7",
-      "hashPath": "microsoft.extensions.dependencyinjection.9.0.7.nupkg.sha512"
+      "sha512": "sha512-VQS/GkFU9oLQmXZv0AR/zluF0YAbEAoUQ5aYMqcRc2TWeKa6m2AjInAOnDhCcoWI5a6LQUCzTcl8B3DZZaPZLg==",
+      "path": "microsoft.extensions.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.7": {
+    "Microsoft.Extensions.Configuration.Abstractions/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-iPK1FxbGFr2Xb+4Y+dTYI8Gupu9pOi8I3JPuPsrogUmEhe2hzZ9LpCmolMEBhVDo2ikcSr7G5zYiwaapHSQTew==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.7",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.7.nupkg.sha512"
+      "sha512": "sha512-oyBSWnEsEi9SZTiwAfuKIdVIiEZ7TvNOtdFaGqyzF9WtomNV+uZHCqhQbnz/ipjtM50BYJ4s0MWbYafolq2mAg==",
+      "path": "microsoft.extensions.configuration.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3eoaKF4Stat1PSN+KFwqmy04sM9DwGuHM1o1lHwuNFM/TqwQ+PCIvaQHS4lcT3kJl5rwvDK4w/rIlR0wc024eQ==",
+      "path": "microsoft.extensions.configuration.binder/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K6M9zulTQ3OU0myKAcBb/Gbfw/aTKa3wlxyDhwfOmT7Wavoxe0lzAkeDjS5+/1dqcgGDUZtIykJIo3T4W7zKbQ==",
+      "path": "microsoft.extensions.dependencymodel/11.0.0",
+      "hashPath": "microsoft.extensions.dependencymodel.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-o188Hh1AqAI91K+R8eY3REW5HzofGastQk8OPLIy4uS8FnJo4Niok/X+HH/nHRO1ApsxW7q1yYFoHDpAZC36fA==",
+      "path": "microsoft.extensions.diagnostics.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.diagnostics.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e3NvNYCuKZ42qlNCryuSmo+xxlhBZeS2Sh5sIPCn+wRSHc0F9N8oAC+r0ki1Yh/KMfw4H6KLh4p9u4TGWye7fw==",
+      "path": "microsoft.extensions.fileproviders.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Hosting.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-n8YORzstMpX1d+Ey1IgXWKqxqGai7YVn18nHiSY19AGlpIXnNxErbtBuUbaMRuUMu1QlplQoB2QHYHRYR7s1Aw==",
+      "path": "microsoft.extensions.hosting.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.hosting.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA==",
+      "path": "microsoft.extensions.logging/11.0.0",
+      "hashPath": "microsoft.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MTMO2V1eT9Dm5VIpJGLNwIjAjoBErUlfuB+DEaZ0tb8J+Nf/Xlj8he5AztK9p1iOJPIyuBeOrVy2u/CSdsfzPw==",
+      "path": "microsoft.extensions.logging.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AaNswJ3NqdNCNqQVlU7iTkvrrrzqrSSxkOC3bLlrwv/CPN7YRz3HoJk7o4ey5v6U8bOHocHsyYoJ7ihK1KUWyQ==",
+      "path": "microsoft.extensions.options/11.0.0",
+      "hashPath": "microsoft.extensions.options.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HH2akbW2HeY/xeZJA5UceuQQX+1Pv/Kxrz/x4XPoH6wYDtgPIlBeOTZlQXlT+b50b1Ym/xfP+WJCX9FW4uLBXQ==",
+      "path": "microsoft.extensions.primitives/11.0.0",
+      "hashPath": "microsoft.extensions.primitives.11.0.0.nupkg.sha512"
     },
     "Microsoft.OpenApi/1.6.14": {
       "type": "package",
@@ -1968,6 +2365,69 @@
       "sha512": "sha512-tTaBT8qjk3xINfESyOPE2rIellPvB7qpVqiWiyA/lACVvz+xOGiXhFUfohcx82NLbi5avzLW0lx+s6oAqQijfw==",
       "path": "microsoft.openapi/1.6.14",
       "hashPath": "microsoft.openapi.1.6.14.nupkg.sha512"
+    },
+    "Serilog/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZC6Le3rr4TVJJjS4KsQAesxeF1EhW9qcZmmG7eP5Y2G3+gTGkJEUXkq4+tZNPtyp05I0wWOxnIjwtxFweJsObw==",
+      "path": "serilog/4.4.0",
+      "hashPath": "serilog.4.4.0.nupkg.sha512"
+    },
+    "Serilog.AspNetCore/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1oNJy9drBQaIr2f4E4pVy6XXRdINNv4l4Q4LAyKdbHnSg5pwFW/iil8pbmHRCq58jUFZO97yEHiBg86m8hz7Eg==",
+      "path": "serilog.aspnetcore/11.0.0",
+      "hashPath": "serilog.aspnetcore.11.0.0.nupkg.sha512"
+    },
+    "Serilog.Extensions.Hosting/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/YP7eSegUevmDBOsnqta5adjqUo+iETiZgcotmtd2waqxhGhcNIcihXeNAZ4IIwEKAY7ab/DGTWjXzU8/jLlIg==",
+      "path": "serilog.extensions.hosting/11.0.0",
+      "hashPath": "serilog.extensions.hosting.11.0.0.nupkg.sha512"
+    },
+    "Serilog.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdQah6TtfKtyRJRDwQNFGI/Y32TLMRIsO+BQGT235ezRvcFb2eJm72yhllcu9/4hS9qOm+4rHUUh4w/Xe5noDw==",
+      "path": "serilog.extensions.logging/11.0.0",
+      "hashPath": "serilog.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Serilog.Formatting.Compact/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wQsv14w9cqlfB5FX2MZpNsTawckN4a8dryuNGbebB/3Nh1pXnROHZov3swtu3Nj5oNG7Ba+xdu7Et/ulAUPanQ==",
+      "path": "serilog.formatting.compact/3.0.0",
+      "hashPath": "serilog.formatting.compact.3.0.0.nupkg.sha512"
+    },
+    "Serilog.Settings.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2fFL1FwT+711DmAGwmbG8V6Z+qinxQgjhg5T+fb3dC7yYwMs4CvOFMZENXyBVHg3/EJecsyWqw7x5vTdQ07xdg==",
+      "path": "serilog.settings.configuration/11.0.0",
+      "hashPath": "serilog.settings.configuration.11.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.Console/6.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8jbqgjUyZlfCuSTaJk6lOca465OndqOz3KZP6Cryt/IqZYybyBu7GP0fE/AXBzrrQB3EBmQntBFAvMVz1COvAA==",
+      "path": "serilog.sinks.console/6.1.1",
+      "hashPath": "serilog.sinks.console.6.1.1.nupkg.sha512"
+    },
+    "Serilog.Sinks.Debug/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4BzXcdrgRX7wde9PmHuYd9U6YqycCC28hhpKonK7hx0wb19eiuRj16fPcPSVp0o/Y1ipJuNLYQ00R3q2Zs8FDA==",
+      "path": "serilog.sinks.debug/3.0.0",
+      "hashPath": "serilog.sinks.debug.3.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.File/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fKL7mXv7qaiNBUC71ssvn/dU0k9t0o45+qm2XgKAlSt19xF+ijjxyA3R6HmCgfKEKwfcfkwWjayuQtRueZFkYw==",
+      "path": "serilog.sinks.file/7.0.0",
+      "hashPath": "serilog.sinks.file.7.0.0.nupkg.sha512"
     },
     "SkiaSharp/2.88.9": {
       "type": "package",
@@ -1997,12 +2457,12 @@
       "path": "sqlitepclraw.core/2.1.6",
       "hashPath": "sqlitepclraw.core.2.1.6.nupkg.sha512"
     },
-    "SQLitePCLRaw.lib.e_sqlite3/2.1.6": {
+    "SQLitePCLRaw.lib.e_sqlite3/3.53.3": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-2ObJJLkIUIxRpOUlZNGuD4rICpBnrBR5anjyfUFQep4hMOIeqW+XGQYzrNmHSVz5xSWZ3klSbh7sFR6UyDj68Q==",
-      "path": "sqlitepclraw.lib.e_sqlite3/2.1.6",
-      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512"
+      "sha512": "sha512-ZXiSbBkrlw2Of/dBqny/qtQol7dlThrUD8zH/jkQicCFm2yn2BbhKsQW0+YHAzhANWz4ZJCz7gvo88BwluVhkA==",
+      "path": "sqlitepclraw.lib.e_sqlite3/3.53.3",
+      "hashPath": "sqlitepclraw.lib.e_sqlite3.3.53.3.nupkg.sha512"
     },
     "SQLitePCLRaw.provider.e_sqlite3/2.1.6": {
       "type": "package",
@@ -2039,12 +2499,40 @@
       "path": "swashbuckle.aspnetcore.swaggerui/6.6.2",
       "hashPath": "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
     },
+    "System.Diagnostics.DiagnosticSource/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+boRR9uSKiIPtFeRLGwO5xylhDF80xpwM+dmk5jgIqqeUKLbujGkGICMTKqQrBzKO6fIp8BU8DV6YZkQukqo3A==",
+      "path": "system.diagnostics.diagnosticsource/11.0.0",
+      "hashPath": "system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+    },
+    "System.IO.Pipelines/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F3biHUDT5JWIKhEcZrRjKuYy7XGZOe3GOU2N6rSOQeZBx+Ko/PY7K+VaC3BwD+ofQ9k0MXIhEB7uqJSRkZAkQQ==",
+      "path": "system.io.pipelines/11.0.0",
+      "hashPath": "system.io.pipelines.11.0.0.nupkg.sha512"
+    },
     "System.Reactive/6.0.1": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-rHaWtKDwCi9qJ3ObKo8LHPMuuwv33YbmQi7TcUK1C264V3MFnOr5Im7QgCTdLniztP3GJyeiSg5x8NqYJFqRmg==",
       "path": "system.reactive/6.0.1",
       "hashPath": "system.reactive.6.0.1.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yNdu/KHBHq1rCu0d6TwKWNL1SvomZB4c/S0l4XKF1PX0gOIlPfnGVeBg7sQ3dmgy5e3UA+JGidak3abyBdlYAQ==",
+      "path": "system.text.encodings.web/11.0.0",
+      "hashPath": "system.text.encodings.web.11.0.0.nupkg.sha512"
+    },
+    "System.Text.Json/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hyLfq7fRYbq8m3ENGqgEYkqxLeLx2xmNMlf6UG1a7RQo9OsTsfm4Ch/E6O+A5vYQ2ThneLUn1CHF644lmH5QhA==",
+      "path": "system.text.json/11.0.0",
+      "hashPath": "system.text.json.11.0.0.nupkg.sha512"
     },
     "Tmds.DBus.Protocol/0.21.2": {
       "type": "package",
